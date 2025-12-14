@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Network Infrastructure Analysis</title>
+
+    <style>
+        body {
+            background: #0f172a;
+            color: white;
+            font-family: Arial, sans-serif;
+            padding: 40px;
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 950px;
+            margin: auto;
+            animation: fadeIn 1.5s ease;
+        }
+
+        h1 {
+            font-size: 32px;
+            color: #00eaff;
+            animation: slideDown 1s ease;
+        }
+
+        /* Image Styling */
+        .project-img {
+            width: 100%;
+            max-height: 380px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin: 20px 0 25px 0;
+            box-shadow: 0 0 20px #00eaff;
+            animation: fadeUp 1.5s ease;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        .project-img:hover {
+            transform: scale(1.04);
+            box-shadow: 0 0 25px cyan;
+        }
+
+        a.back {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            border: 1px solid cyan;
+            border-radius: 8px;
+            color: cyan;
+            text-decoration: none;
+            animation: fadeUp 1.5s ease;
+        }
+
+        a.back:hover {
+            background: cyan;
+            color: black;
+        }
+
+        /* ANIMATIONS */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes fadeUp {
+            0% { opacity: 0; transform: translateY(30px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes slideDown {
+            0% { opacity: 0; transform: translateY(-30px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Network Infrastructure Analysis</h1>
+
+    <!-- Gambar project -->
+    <img src="../images/profile 4.jpg" alt="Network Project Image" class="project-img">
+
+    <!-- Content -->
+    <p>
+        This project focuses on analyzing and designing a secure and efficient network infrastructure 
+        for an organization. The goal is to ensure smooth communication, high reliability, and strong 
+        protection against cyber threats. A modern network must support large volumes of traffic, 
+        remote users, cloud services, and IoT devices while maintaining performance and security.
+    </p>
+
+    <p>
+        The analysis begins by mapping the existing network topology, including routers, switches, 
+        firewalls, wireless access points, and connected devices. This helps identify bottlenecks, 
+        outdated hardware, or misconfigured equipment that may affect stability or speed. A detailed 
+        review of IP addressing, VLAN segmentation, and subnet design is performed to ensure that 
+        the network is scalable and organized.
+    </p>
+
+    <p>
+        Security assessment plays a major role in this project. The network is tested for vulnerabilities 
+        such as open ports, weak firewall rules, insecure routing protocols, and unprotected services. 
+        Best practices like network segmentation, zero-trust access, intrusion detection systems (IDS), 
+        and firewall hardening are evaluated and recommended.
+    </p>
+
+    <p>
+        The project involves analyzing both wired and wireless components. Wireless networks are tested 
+        for signal weaknesses, insecure encryption (WEP, WPA), and rogue access points. Proper deployment 
+        of WPA3, MAC filtering, and enterprise-level authentication is recommended to secure wireless 
+        communication.
+    </p>
+
+    <p>
+        Several diagnostic tools are used in this project, including Wireshark for packet inspection, 
+        Nmap for network scanning, SolarWinds for monitoring, and Cisco Packet Tracer for simulation. 
+        These tools help uncover misconfigurations, latency issues, and potential attack points.
+    </p>
+
+    <p>
+        The final deliverables include a redesigned network plan, improved security policies, upgraded 
+        hardware recommendations, and performance optimization strategies. The proposed improvements help 
+        the organization achieve a robust, efficient, and secure network environment suitable for future 
+        expansion.
+    </p>
+
+    <!-- Back button -->
+    <a href="../portfolio.html" class="back">← Back to Portfolio</a>
+
+</div>
+
+</body>
+</html>

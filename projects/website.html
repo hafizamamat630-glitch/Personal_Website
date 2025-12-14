@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website Design</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 40px;
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: white;
+            line-height: 1.75;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        /* Title */
+        h1 {
+            font-size: 36px;
+            color: #00eaff;
+            margin-bottom: 20px;
+        }
+
+        /* Image Card */
+        .image-box {
+            width: 100%;
+            max-height: 330px;
+            overflow: hidden;
+            border-radius: 16px;
+            margin-bottom: 30px;
+            box-shadow: 0 0 25px #00c6ff;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .image-box img {
+            width: 100%;
+            display: block;
+        }
+
+        /* Back Button */
+        .back-btn {
+            display: inline-block;
+            margin-top: 35px;
+            padding: 12px 28px;
+            border-radius: 10px;
+            font-size: 18px;
+            background: #00eaff;
+            color: #0f172a;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 0 20px #00eaff;
+            transition: 0.25s ease;
+        }
+
+        .back-btn:hover {
+            background: #00bcd4;
+            box-shadow: 0 0 30px #00bcd4;
+            transform: translateY(-3px);
+        }
+
+        /* Float Animation */
+        @keyframes float {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+            100% { transform: translateY(0); }
+        }
+
+        /* PAGE LOAD ANIMATION */
+        .page-animate {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        .page-animate.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container page-animate">
+
+    <h1>Portfolio Website Design</h1>
+
+    <!-- Image Section -->
+    <div class="image-box">
+        <img src="../images/profile 5.jpg" alt="Portfolio Website Project" height="483">
+    </div>
+
+    <p>
+        This project focuses on designing and developing a fully responsive and modern website that 
+        offers seamless user experience across all devices. The goal is to create a platform that is 
+        visually appealing, fast, secure, and optimized for both usability and performance.
+    </p>
+
+    <p>
+        The development process starts with planning the website structure, including layout, 
+        navigation flow, wireframes, color schemes, and typography. Accessibility is prioritized to 
+        ensure that the website can be used by individuals with different needs. The interface is designed 
+        to be intuitive, with clear CTA buttons, readable fonts, and organized sections.
+    </p>
+
+    <p>
+        During development, HTML, CSS, and JavaScript are used to build interactive elements such as 
+        animations, forms, dynamic menus, and smooth scrolling effects. CSS frameworks like Tailwind or 
+        Bootstrap may be used to accelerate development while ensuring design consistency.
+    </p>
+
+    <p>
+        Performance optimization is a key focus of the project. This includes minimizing image sizes, 
+        reducing render-blocking scripts, enabling caching, and optimizing file structures. 
+        These improvements help the website load faster, which enhances SEO ranking and user satisfaction.
+    </p>
+
+    <p>
+        Security is also addressed by implementing HTTPS, sanitizing form inputs, enabling CSP headers, 
+        and protecting the site from common vulnerabilities such as XSS, CSRF, and SQL injection. 
+        Regular updates and server-side hardening are recommended to maintain long-term security.
+    </p>
+
+    <p>
+        The final website is thoroughly tested using tools like Google Lighthouse, GTmetrix, and 
+        W3C validation to ensure high performance, compatibility, and error-free code. The end result 
+        is a professional and user-friendly website suitable for business use, portfolio display, 
+        or online services.
+    </p>
+
+    <!-- Back to Portfolio Button -->
+    <a href="../portfolio.html" class="back-btn">← Back to Portfolio</a>
+
+</div>
+
+<!-- JAVASCRIPT -->
+<script>
+    window.addEventListener("load", () => {
+        document.querySelector(".page-animate").classList.add("show");
+    });
+</script>
+
+</body>
+</html>

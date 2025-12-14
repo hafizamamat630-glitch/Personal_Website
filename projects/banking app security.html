@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Banking App Security Analysis</title>
+
+    <style>
+        body {
+            background: #0f172a;
+            color: white;
+            font-family: Arial, sans-serif;
+            padding: 40px;
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 950px;
+            margin: auto;
+            animation: fadeIn 1.5s ease;
+        }
+
+        h1 {
+            font-size: 32px;
+            color: #00eaff;
+            animation: slideDown 1s ease;
+        }
+
+        /* Image Styling */
+        .project-img {
+            width: 100%;
+            max-height: 380px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin: 20px 0 25px 0;
+            box-shadow: 0 0 20px #00eaff;
+            animation: fadeUp 1.5s ease;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        .project-img:hover {
+            transform: scale(1.04);
+            box-shadow: 0 0 25px cyan;
+        }
+
+        a.back {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            border: 1px solid cyan;
+            border-radius: 8px;
+            color: cyan;
+            text-decoration: none;
+            animation: fadeUp 1.5s ease;
+        }
+
+        a.back:hover {
+            background: cyan;
+            color: black;
+        }
+
+        /* ANIMATIONS */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes fadeUp {
+            0% { opacity: 0; transform: translateY(30px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes slideDown {
+            0% { opacity: 0; transform: translateY(-30px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    
+    <h1>Banking App Security Analysis</h1>
+
+    <!-- Gambar project -->
+    <img src="../images/profile 3.jpg" alt="project" class="project-img">
+
+    <p>
+    This project involves a comprehensive security analysis of a modern mobile banking application. 
+    The objective is to identify weaknesses that may allow attackers to compromise user accounts,
+    intercept sensitive data, or disrupt financial operations. Banking applications are high-value 
+    targets, which makes understanding their security posture extremely important.
+    </p>
+
+    <p>
+    The assessment begins with an evaluation of the application's authentication mechanisms.
+    This includes analyzing password strength requirements, multi-factor authentication (MFA),
+    session handling, and protection against brute-force attacks. Special attention is given to
+    how the app stores and manages authentication tokens, as poorly implemented token storage 
+    can lead to account takeover attacks.
+    </p>
+
+    <p>
+    Network communication is also examined to ensure that data transmitted between the user and 
+    the server is properly encrypted using secure protocols such as TLS 1.3. The project includes 
+    testing for vulnerabilities such as man-in-the-middle (MITM) attacks, SSL stripping, and 
+    insecure API endpoints that may expose personal or financial information.
+    </p>
+
+    <p>
+    A deep dive into the app’s internal code structure is performed through secure code review.
+    This involves checking how user data is stored locally, how input is validated, and whether 
+    sensitive information—such as credit card numbers, personal details, or PIN codes—is 
+    adequately protected. The review also identifies insecure coding patterns such as 
+    hardcoded credentials, weak encryption implementations, and unprotected debug logs.
+    </p>
+
+    <p>
+    Several industry-standard penetration testing tools are used in this analysis, including 
+    Burp Suite, OWASP ZAP, MobSF, and dynamic application scanners. These tools help uncover 
+    common vulnerabilities such as insecure direct object references (IDOR), insufficient 
+    authorization, weak API security, and potential injection attacks.
+    </p>
+
+    <p>
+    Based on the findings, the project provides a detailed list of security improvements. 
+    Recommendations include implementing stronger encryption standards, enforcing 
+    multi-layered authentication, securing API gateways, enhancing network-level protections, 
+    and educating users on safe online banking practices. These improvements significantly 
+    reduce the risk of unauthorized access and ensure the safety and reliability 
+    of the banking application's ecosystem.
+    </p>
+
+    <!-- Back button masih ada -->
+    <a href="../portfolio.html" class="back">← Back to Portfolio</a>
+
+</div>
+
+</body>
+</html>

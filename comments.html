@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Comments</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- MAIN CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="comments-body">
+
+  <!-- ===============================
+       VIDEO BACKGROUND (COMMENTS ONLY)
+       =============================== -->
+  <video class="comment-bg-video" autoplay muted loop playsinline>
+    <source src="video/myAnimate.mp4" type="video/mp4">
+  </video>
+
+  <!-- OVERLAY -->
+  <div class="comment-overlay"></div>
+
+  <!-- ===============================
+       PAGE CONTENT
+       =============================== -->
+  <div class="comment-page">
+
+    <!-- NAVBAR -->
+    <nav>
+      <div class="logo">COMMENTS.</div>
+      <ul>
+        <li><a href="homepage.html">Home</a></li>
+        <li><a href="biodata.html">Biodata</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="video.html">Video</a></li>
+        <li><a class="active" href="comments.html">Comment</a></li>
+      </ul>
+    </nav>
+
+    <!-- COMMENT SECTION -->
+    <section class="section" style="justify-content:center;">
+
+      <div class="card" style="width:500px;">
+        <h3>Leave A Comment</h3>
+
+        <form>
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email" required>
+          <textarea placeholder="Your Comment" required></textarea>
+          <button class="btn" type="submit">Submit</button>
+        </form>
+      </div>
+
+    </section>
+
+    <!-- NAV BUTTON -->
+    <div class="nav-btns">
+      <button onclick="window.location.href='video.html'">Previous</button>
+    </div>
+
+  </div> <!-- END comment-page -->
+
+  <!-- JS -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>

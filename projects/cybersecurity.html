@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cybersecurity Project</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 40px;
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: white;
+            line-height: 1.75;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        /* Title */
+        h1 {
+            font-size: 36px;
+            color: #00eaff;
+            margin-bottom: 20px;
+        }
+
+        /* Image Card */
+        .image-box {
+            width: 100%;
+            max-height: 330px;
+            overflow: hidden;
+            border-radius: 16px;
+            margin-bottom: 30px;
+            box-shadow: 0 0 25px #00c6ff;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .image-box img {
+            width: 100%;
+            display: block;
+        }
+
+        /* Back Button */
+        .back-btn {
+            display: inline-block;
+            margin-top: 35px;
+            padding: 12px 28px;
+            border-radius: 10px;
+            font-size: 18px;
+            background: #00eaff;
+            color: #0f172a;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 0 20px #00eaff;
+            transition: 0.25s ease;
+        }
+
+        .back-btn:hover {
+            background: #00bcd4;
+            box-shadow: 0 0 30px #00bcd4;
+            transform: translateY(-3px);
+        }
+
+        /* Float Animation */
+        @keyframes float {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+            100% { transform: translateY(0); }
+        }
+
+        /* PAGE LOAD ANIMATION */
+        .page-animate {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .page-animate.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container page-animate">
+
+    <h1>Cybersecurity Project</h1>
+
+    <!-- Image Section -->
+    <div class="image-box">
+        <img src="../images/profile 6.jpg" alt="Cybersecurity Project">
+    </div>
+
+    <p>
+        This project provides an in-depth assessment of cybersecurity threats facing modern 
+        digital systems. Its objective is to identify vulnerabilities, analyze attack vectors, 
+        and propose strategies to strengthen the organization’s security posture. With increasing 
+        cyberattacks worldwide, proactive threat analysis is crucial.
+    </p>
+
+    <p>
+        The assessment begins by reviewing the organization’s digital assets, including servers, 
+        applications, user accounts, and cloud environments. A complete asset inventory helps determine 
+        which systems are most valuable and most likely to be targeted by attackers.
+    </p>
+
+    <p>
+        Various forms of cyber threats are analyzed, such as phishing, malware infections, insider threats, 
+        ransomware, and network intrusions. Attack simulations and vulnerability scans are performed 
+        using industry tools like Nessus, Burp Suite, Metasploit, and OpenVAS. These tools detect 
+        weaknesses such as outdated software, misconfigured firewalls, and insecure services.
+    </p>
+
+    <p>
+        Human factors are also examined, as employees often represent the weakest link in cybersecurity. 
+        Social engineering risks, weak passwords, unsafe browsing habits, and poor email hygiene are 
+        evaluated to determine the likelihood of successful attacks.
+    </p>
+
+    <p>
+        Based on the findings, a comprehensive list of security improvements is created. 
+        Recommendations include implementing stronger authentication, encrypting sensitive data, 
+        deploying endpoint protection, enabling log monitoring, and conducting regular security awareness 
+        training. The project also proposes incident response plans to minimize damage in case of an attack.
+    </p>
+
+    <p>
+        Overall, this project demonstrates the importance of continuous monitoring, security hardening, 
+        and strategic planning to defend against evolving cyber threats.
+    </p>
+
+    <!-- Back to Portfolio Button -->
+    <a href="../portfolio.html" class="back-btn">← Back to Portfolio</a>
+
+</div>
+
+<!-- PAGE LOAD SCRIPT -->
+<script>
+    window.addEventListener("load", () => {
+        document.querySelector(".page-animate").classList.add("show");
+    });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Homepage</title>
+
+<!-- CSS FILE -->
+<link rel="stylesheet" href="css/style.css">
+
+<!-- FONT AWESOME (UNTUK LOGO FACEBOOK & INSTAGRAM) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+</head>
+
+<body>
+<canvas id="matrix"></canvas>
+
+<nav>
+  <div class="logo">HOMEPAGE.</div>
+
+  <!-- Mobile Menu Button -->
+  <div class="menu-btn">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <ul class="nav-links">
+    <li><a class="active" href="homepage.html">Home</a></li>
+    <li><a href="biodata.html">Biodata</a></li>
+    <li><a href="portfolio.html">Portfolio</a></li>
+    <li><a href="video.html">Video</a></li>
+    <li><a href="comments.html">Comment</a></li>
+  </ul>
+</nav>
+
+<section class="section">
+  <div class="content">
+    <h3>Hello, it's Me</h3>
+    <h1>HAFIZAM <span>AMAT</span></h1>
+    <h3 class="typing">And I'm a <span>Cybersecurity Student</span></h3>
+
+    <p>
+      I am passionate about cybersecurity, networking and web development.
+      This website showcases my biodata, projects, videos and feedback.
+    </p>
+
+    <div class="contact-info">
+      <p><i class="fa-solid fa-phone"></i> Phone: +60 16-680 5231</p>
+
+      <p>
+        <i class="fa-brands fa-instagram"></i>
+        Instagram:
+        <a href="https://www.instagram.com/username" target="_blank">hfm.22</a>
+      </p>
+
+      <p>
+        <i class="fa-brands fa-facebook"></i>
+        Facebook:
+        <a href="https://www.facebook.com/username" target="_blank">Hafizam Amat</a>
+      </p>
+    </div>
+
+    <a class="btn" href="biodata.html">About Me</a>
+  </div>
+
+  <div class="image-box">
+    <img src="images/profile.jpg" alt="My profile picture" class="profile-img">
+
+  </div>
+</section>
+
+<!-- ===== SERVICES SECTION ===== -->
+<section class="services-section">
+  <h2 class="section-title">My Services</h2>
+  <div class="services-cards">
+      <div class="service-card">
+          <h3>Web Development & Animation</h3>
+          <p>Create responsive websites, interactive animations, and modern web designs.</p>
+      </div>
+      <div class="service-card">
+          <h3>Cybersecurity</h3>
+          <p>Provide cybersecurity solutions, penetration testing, and network protection.</p>
+      </div>
+  </div>
+</section>
+
+<!-- Animated tech background -->
+<div class="tech-bg"></div>
+<script src="js/script.js"></script>
+	<script>
+const canvas = document.getElementById("matrix");
+const ctx = canvas.getContext("2d");
+
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+const letters = "01<>[]{}/*-+ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+const drops = Array(Math.floor(canvas.width / 20)).fill(1);
+
+function draw() {
+    ctx.fillStyle = "rgba(0, 20, 50, 0.15)";
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+    ctx.fillStyle = "#00f7ff";
+    ctx.font = "20px monospace";
+
+    drops.forEach((y, i) => {
+        const text = letters[Math.floor(Math.random() * letters.length)];
+        ctx.fillText(text, i * 20, y * 20);
+
+        if (y * 20 > canvas.height && Math.random() > 0.95) {
+            drops[i] = 0;
+        }
+        drops[i]++;
+    });
+}
+
+setInterval(draw, 50);
+
+window.addEventListener("resize", () => {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+});
+</script>
+
+</body>
+</html>
